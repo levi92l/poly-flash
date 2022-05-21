@@ -7,7 +7,7 @@ import { dodoV2Pool, erc20Address } from "../constants/addresses";
 import { Contract } from "@ethersproject/contracts";
 import { getBigNumber } from "../utils";
 
-describe("dodo flashloan", () => {
+describe("dodo flashloan on polygon", () => {
   let Sample: DODOFlashloan;
   let owner: SignerWithAddress;
   let addr1: SignerWithAddress;
